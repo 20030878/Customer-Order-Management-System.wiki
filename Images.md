@@ -1,4 +1,4 @@
 ![cofee](https://github.com/user-attachments/assets/725d0874-f6c9-4e30-857d-adc2f19deb38)
 ![sandwitch](https://github.com/user-attachments/assets/4f61cccf-c90f-4c3b-9907-22f3319fd126)
 ![tea](https://github.com/user-attachments/assets/03f35f8f-8cd8-4efc-bd18-d882bf062587)
-## These are the images as used in Dashboard as for customer order  management system
+## In the context of a Customer Order Management System these images can be used to enhance the user experience both for the customers and admins.The Customer Order Management System utilizes HTML, CSS and JavaScript for its front-end development, ensuring a responsive and user-friendly interface.  HTML is used for structuring the content and elements of the webpage, while CSS handles the layout, styling, and responsiveness of the design across different devices. JavaScript enables dynamic interactions, allowing real-time updates, such as order tracking and product customization, enhancing the overall customer and admin experience. These technologies together create a seamless and efficient platform for browsing, ordering, and managing products in a café setting.
